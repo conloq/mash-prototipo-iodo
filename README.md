@@ -156,3 +156,7 @@ O ESP32 não roda o OpenCV completo. Há dois caminhos: (a) calcular no próprio
 - O broker público é aberto: qualquer pessoa que souber o tópico lê as mensagens. Não envie dados pessoais; para a demonstração basta trocar o código `demo01` por algo único.
 - O Wokwi não simula câmera; por isso o celular faz esse papel.
 - A regra de cor foi pensada para gota sobre fundo branco e não foi testada com mostura real.
+
+## Como contribuir
+
+Este repo segue o fluxo de trabalho do Mash, o mesmo dos outros repos da org, sem fluxo próprio: issue neste repo pelo template "Especificação", Draft até ser checada, Ready só na Sprint Planning, branch `<tipo>/<N>-<descricao-curta>`, PR com `Closes #N` e merge pelo Haimon. Passo a passo e mapa de onde criar cada issue: [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md).
