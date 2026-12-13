@@ -159,4 +159,4 @@ O ESP32 não roda o OpenCV completo. Há dois caminhos: (a) calcular no próprio
 
 ## Como contribuir
 
-Este repo segue o fluxo de trabalho do Mash, o mesmo dos outros repos da org, sem fluxo próprio: issue neste repo pelo template "Especificação", Draft até ser checada, Ready só na Sprint Planning, branch `<tipo>/<N>-<descricao-curta>`, PR com `Closes #N` e merge pelo Haimon. Passo a passo e mapa de onde criar cada issue: [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md).
+Este repo segue o fluxo de trabalho do Mash, o mesmo dos outros repos da org, sem fluxo próprio: issue neste repo pelo template "Especificação", Draft até ser checada, Backlog depois do carimbo `Validada em <sha> (<data>)`, Ready só na Sprint Planning, branch `<tipo>/<N>-<descricao-curta>`, PR com `Closes #N` e merge pelo Haimon. Passo a passo e mapa de onde criar cada issue: [`conloq/.github/FLUXO.md`](https://github.com/conloq/.github/blob/main/FLUXO.md).
